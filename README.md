@@ -1,6 +1,6 @@
 # Hi, I'm Khang Nguyen
 
-I’m studying Computer Science at the **University of Illinois Chicago** and expect to graduate in **May 2027**. I’m looking for software engineering internships and entry-level roles in backend development and systems programming.
+I’m pursuing a B.S. in Computer Science at the **University of Illinois Chicago** and expect to graduate in **May 2027**. I’m looking for software engineering internships and entry-level roles in backend development and systems programming.
 
 I started at Nashville State Community College before transferring to UIC. I like working on both sides of a service, from writing the code that handles connections to running it on Linux and measuring how it performs.
 
